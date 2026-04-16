@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faith & Grace</title>
+
+  <!-- Bootstrap CSS for the header -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to bottom, #ffd6e8, #fff0f6);
+      color: #7a3d5c;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      padding: 50px 20px 30px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      color: #d14d8b;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #9b5c7b;
+    }
+
+    .container-custom {
+      width: 90%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px 0 50px;
+    }
+
+    .verse-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .verse-box {
+      background: #fff;
+      border: 3px solid #f7b6d2;
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 8px 20px rgba(209, 77, 139, 0.12);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .verse-box:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 25px rgba(209, 77, 139, 0.18);
+    }
+
+    .verse-box h2 {
+      font-size: 1.2rem;
+      color: #d14d8b;
+      margin-bottom: 12px;
+    }
+
+    .verse-box p {
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #7a3d5c;
+    }
+
+    .quote {
+      font-style: italic;
+      margin-bottom: 14px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px 15px 35px;
+      color: #9b5c7b;
+      font-size: 0.95rem;
+    }
+
+    .top-box {
+      background: rgba(255, 255, 255, 0.7);
+      border: 2px solid #f4aacb;
+      border-radius: 18px;
+      padding: 20px;
+      margin-bottom: 30px;
+      text-align: center;
+    }
+
+    .top-box h2 {
+      color: #d14d8b;
+      margin-bottom: 10px;
+    }
+
+    .verse-img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 15px;
+      margin-bottom: 15px;
+      border: 2px solid #f7b6d2;
+    }
+
+    .media-box {
+      background: #fff;
+      border: 3px solid #f7b6d2;
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 8px 20px rgba(209, 77, 139, 0.12);
+      margin-top: 30px;
+    }
+
+    .media-box h2 {
+      color: #d14d8b;
+      margin-bottom: 15px;
+    }
+
+    .video-wrap,
+    .tableau-wrap {
+      margin-top: 15px;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .nested-list-box {
+      background: #fff;
+      border: 3px solid #f7b6d2;
+      border-radius: 20px;
+      padding: 25px;
+      box-shadow: 0 8px 20px rgba(209, 77, 139, 0.12);
+      margin-top: 30px;
+    }
+
+    .nested-list-box h2 {
+      color: #d14d8b;
+      margin-bottom: 15px;
+    }
+
+    .nested-list-box ul,
+    .nested-list-box ol {
+      margin-left: 22px;
+      margin-top: 10px;
+    }
+
+    .nested-list-box li {
+      margin-bottom: 8px;
+      line-height: 1.6;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+
+      .verse-box {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body class="d-flex flex-column h-100">
+
+  <main class="flex-shrink-0">
+    <!-- New header/navbar only -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white py-3">
+      <div class="container px-5">
+        <a class="navbar-brand" href="index.html">
+          <span class="fw-bolder text-primary">Get To Know Me</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 small fw-bolder">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="resume.html">Resume</a></li>
+            <li class="nav-item"><a class="nav-link" href="Jesus.html">Jesus</a></li>
+            <li class="nav-item"><a class="nav-link" href="AiGame.html">Game</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Original verses page style kept the same -->
+    <header>
+      <h1>Faith & Grace</h1>
+      <p>Pretty pink Bible verses to bring peace, love, and encouragement</p>
+    </header>
+
+    <div class="container-custom">
+      <div class="top-box">
+        <h2>My Favorite Christian Verses</h2>
+        <p>A soft and simple place to keep reminders of God’s love.</p>
+      </div>
+
+      <div class="verse-grid">
+        <div class="verse-box">
+          <h2>Jeremiah 29:11</h2>
+          <p class="quote">"For I know the plans I have for you," declares the Lord, "plans to prosper you and not to harm you, plans to give you hope and a future."</p>
+        </div>
+
+        <div class="verse-box">
+          <h2>Philippians 4:13</h2>
+          <p class="quote">"I can do all things through Christ who strengthens me."</p>
+        </div>
+
+        <div class="verse-box">
+          <h2>Psalm 46:5</h2>
+          <p class="quote">"God is within her, she will not fall; God will help her at break of day."</p>
+        </div>
+
+        <div class="verse-box">
+          <h2>Proverbs 3:5</h2>
+          <p class="quote">"Trust in the Lord with all your heart and lean not on your own understanding."</p>
+        </div>
+
+        <div class="verse-box">
+          <h2>Romans 8:28</h2>
+          <p class="quote">"And we know that in all things God works for the good of those who love him, who have been called according to his purpose."</p>
+        </div>
+
+        <div class="verse-box">
+          <h2>1 Corinthians 16:14</h2>
+          <p class="quote">"Let all that you do be done in love."</p>
+        </div>
+
+        <div class="verse-box">
+          <h2>Isaiah 41:10</h2>
+          <p class="quote">"So do not fear, for I am with you; do not be dismayed, for I am your God."</p>
+        </div>
+
+        <div class="verse-box">
+          <h2>Matthew 5:14</h2>
+          <p class="quote">"You are the light of the world. A town built on a hill cannot be hidden."</p>
+        </div>
+      </div>
+
+      <!-- Added YouTube iframe -->
+      <div class="media-box">
+        <h2>Jesus Video</h2>
+        <p>Here is a YouTube video about Jesus:</p>
+        <div class="video-wrap">
+          <iframe
+            width="100%"
+            height="500"
+            src="https://www.youtube.com/embed/ordhsDeAt60"
+            title="Jesus and the Woman at the Well"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Added nested unordered and ordered lists -->
+      <div class="nested-list-box">
+        <h2>Ways Jesus Inspires Me</h2>
+        <ul>
+          <li>Jesus teaches love
+            <ol>
+              <li>Love God with all your heart</li>
+              <li>Love your neighbor as yourself</li>
+            </ol>
+          </li>
+          <li>Jesus teaches faith
+            <ol>
+              <li>Trust God in hard times</li>
+              <li>Stay strong through prayer</li>
+            </ol>
+          </li>
+          <li>Jesus teaches service
+            <ol>
+              <li>Help others with kindness</li>
+              <li>Lead by example every day</li>
+            </ol>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Added Tableau graphic -->
+      <div class="media-box">
+        <h2>Tableau Graphic About Jesus</h2>
+        <p>This Tableau graphic explores the names of Jesus in Isaiah 9:6.</p>
+
+        <div class="tableau-wrap">
+          <div class='tableauPlaceholder' id='viz168Jesus' style='position: relative'>
+            <noscript>
+              <a href='#'>
+                <img alt='Isaiah 9:6 Interactive Art'
+                  src='https://public.tableau.com/static/images/Is/Isaiah9-6/Isaiah9-6ArtData/1_rss.png'
+                  style='border: none' />
+              </a>
+            </noscript>
+            <object class='tableauViz' style='display:none;'>
+              <param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' />
+              <param name='embed_code_version' value='3' />
+              <param name='site_root' value='' />
+              <param name='name' value='Isaiah9-6/Isaiah9-6ArtData' />
+              <param name='tabs' value='no' />
+              <param name='toolbar' value='yes' />
+              <param name='showVizHome' value='n' />
+            </object>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    Made with faith, love, and a little pink.
+  </footer>
+
+  <script src="https://public.tableau.com/javascripts/api/viz_v1.js"></script>
+  <script>
+    var divElement = document.getElementById('viz168Jesus');
+    var vizElement = divElement.getElementsByTagName('object')[0];
+    vizElement.style.width = '100%';
+    vizElement.style.height = '700px';
+    var scriptElement = document.createElement('script');
+    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';
+    vizElement.parentNode.insertBefore(scriptElement, vizElement);
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
